@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React-project</title>
+</head>
+<body>
+     <main id="container"></main>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+        <script type="text/babel">
+
+                
+                function Card(){
+                   return(
+                    <div>
+                         <h1>Hello World!</h1>
+                        <p> Welcome to complete React Course</p>
+                        <button>Start</button>
+                    
+                    </div>);
+                }
+
+                const App = (
+                    
+                <>
+                    <Card/>
+                </>
+                
+                );
+
+                const container = document.querySelector('#container');
+                const root = ReactDOM.createRoot(container);
+                root.render(App);
+                
+        </script>
+</body>
+</html>
